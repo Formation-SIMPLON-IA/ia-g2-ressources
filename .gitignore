@@ -2,3 +2,6 @@
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+
+# Galerie : modèles produits par les notebooks, régénérables
+galerie_reentrainement/models/
